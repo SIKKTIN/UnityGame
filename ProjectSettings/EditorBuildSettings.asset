@@ -4,5 +4,14 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 79441bf9a15bc274b9b5f6b0ed3dd97c
+  - enabled: 1
+    path: Assets/Scenes/OutpostPreparation.unity
+    guid: 5df582266ba716949846bcfbd9391974
+  - enabled: 1
+    path: Assets/Scenes/ExplorationPrototype.unity
+    guid: 01c0d979180e53b40a11e09d12788165
   m_configObjects: {}
